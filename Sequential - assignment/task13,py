@@ -1,0 +1,5 @@
+metr = float(input("Uzunlikni metrda kiriting: "))
+
+santimetr = metr * 100
+
+print(int(santimetr))
